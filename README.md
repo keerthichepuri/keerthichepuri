@@ -155,3 +155,13 @@ I'm currently focusing on building a strong foundation in **AI & ML**, while als
   Feel free to explore my repositories and follow my journey in 
   <b>AI, Machine Learning & Software Development.</b>
 </p>
+
+---
+
+## 💻 LeetCode Progress
+
+![LeetCode Stats](https://leetcard.jacoblin.cool/oMkwWWC1c2?ext=heatmap&theme=dark)
+
+[Visit My LeetCode Profile](https://leetcode.com/u/oMkwWWC1c2/)
+
+---
