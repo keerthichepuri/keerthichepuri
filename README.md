@@ -160,7 +160,7 @@ I'm currently focusing on building a strong foundation in **AI & ML**, while als
 
 ## 💻 LeetCode Progress
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/oMkwWWC1c2?ext=heatmap&theme=dark)
+![LeetCode Heatmap](https://leetcard.jacoblin.cool/oMkwWWC1c2?ext=heatmap)
 
 [Visit My LeetCode Profile](https://leetcode.com/u/oMkwWWC1c2/)
 
